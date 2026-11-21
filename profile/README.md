@@ -25,9 +25,7 @@ Django News was started in 2019 by [@jefftriplett](https://github.com/jefftriple
 ## Recent Django Jobs
 
 <!--START_SECTION:jobs-->
-- [CPython Developer in Residence](https://djangojobboard.com/3788/cpython-developer-in-residence-python-software-foundation/)
-- [Senior Python Engineer (Barcelona-based / Relocation support to Barcelona)](https://djangojobboard.com/3787/senior-python-engineer-barcelona-based-relocation-support-to-barcelona-manychat/)
-- [Senior Backend Developer (Python)](https://djangojobboard.com/4144/senior-backend-developer-python-proxify-ab/)
+
 <!--END_SECTION:jobs-->
 
 ## Recent Django Chat Podcast Episodes
