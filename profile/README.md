@@ -25,7 +25,7 @@ Django News was started in 2019 by [@jefftriplett](https://github.com/jefftriple
 ## Recent Django Jobs
 
 <!--START_SECTION:jobs-->
-
+- [Django Backend Engineer](https://djangojobboard.com/4794/django-backend-engineer-ailytics/)
 <!--END_SECTION:jobs-->
 
 ## Recent Django Chat Podcast Episodes
