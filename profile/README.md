@@ -15,11 +15,11 @@ Django News was started in 2019 by [@jefftriplett](https://github.com/jefftriple
 ## Recent Django News
 
 <!--START_SECTION:news-->
+- [Issue 365: PostgreSQL 19 Ships and Black Friday Deals](https://django-news.com/archive/issue-365-postgresql-19-ships-and-black-friday/)
 - [Issue 364: 2027 DSF Board Nominations](https://django-news.com/archive/issue-364-2027-dsf-board-nominations/)
 - [Issue 363: Wagtail's new API](https://django-news.com/archive/issue-363-wagtails-new-api/)
 - [Issue 362: Django 6.1.3, 6.0.10, and 5.2.19 Security Releases](https://django-news.com/archive/issue-362-django-613-6010-and-5219-security/)
 - [Issue 361: DjangoCon Europe and DjangoCon US 2026 Videos Are Out](https://django-news.com/archive/issue-361-djangocon-europe-and-djangocon-us-2026/)
-- [Issue 360: Python and Wagtail Security Releases](https://django-news.com/archive/issue-360-python-and-wagtail-security-releases/)
 <!--END_SECTION:news-->
 
 ## Recent Django Jobs
