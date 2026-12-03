@@ -43,11 +43,11 @@ Django News was started in 2019 by [@jefftriplett](https://github.com/jefftriple
 ## Recent Django Videos
 
 <!--START_SECTION:videos-->
+- [The Right Channel at the Right Time with Natalia Bidart](https://djangotv.com/videos/djangonaut-space/2026/the-right-channel-at-the-right-time-with-natalia-bidart/)
+- [From librarian to Djangonaut - My Open Source journey with Annabelle Wiegart](https://djangotv.com/videos/djangonaut-space/2026/from-librarian-to-djangonaut-my-open-source-journey-with-annabelle-wiegart/)
 - [Code Is Not the Bottleneck - Johannes Maron](https://djangotv.com/videos/djangochat/2026/code-is-not-the-bottleneck-johannes-maron/)
 - [Databases, Django APIs, and AI - Haki Benita](https://djangotv.com/videos/djangochat/2026/databases-django-apis-and-ai-haki-benita/)
-- [From librarian to Djangonaut - My Open Source journey with Annabelle Wiegart](https://djangotv.com/videos/djangonaut-space/2026/from-librarian-to-djangonaut-my-open-source-journey-with-annabelle-wiegart/)
 - [Orientation with Kojo Idrissa](https://djangotv.com/videos/djangocon-us/2026/orientation-with-kojo-idrissa-2/)
-- [Opening Remarks (Monday) with Keanya Phelps](https://djangotv.com/videos/djangocon-us/2026/opening-remarks-monday-with-keanya-phelps-1/)
 <!--END_SECTION:videos-->
 
 ## Follow us
