@@ -25,9 +25,10 @@ Django News was started in 2019 by [@jefftriplett](https://github.com/jefftriple
 ## Recent Django Jobs
 
 <!--START_SECTION:jobs-->
+- [Senior Software Engineer](https://djangojobboard.com/5983/senior-software-engineer-mimic-proxy/)
+- [Junior / Mid-level Python Developer](https://djangojobboard.com/5939/junior-mid-level-python-developer-pandalogic/)
 - [Senior Full-stack Engineer (Python/React) - Advertising](https://djangojobboard.com/5146/senior-full-stack-engineer-pythonreact-advertising-truelogic-software/)
 - [Senior Software Developer](https://djangojobboard.com/5023/senior-software-developer-loopio-inc/)
-- [Django Backend Engineer](https://djangojobboard.com/4794/django-backend-engineer-ailytics/)
 <!--END_SECTION:jobs-->
 
 ## Recent Django Chat Podcast Episodes
