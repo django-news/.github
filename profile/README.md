@@ -15,11 +15,11 @@ Django News was started in 2019 by [@jefftriplett](https://github.com/jefftriple
 ## Recent Django News
 
 <!--START_SECTION:news-->
+- [Issue 367: DSF Board Election Voting Is Open](https://django-news.com/archive/issue-367-dsf-board-election-voting-is-open/)
 - [Issue 366: Meet the DSF's First Executive Director](https://django-news.com/archive/issue-366-meet-the-dsfs-first-executive-director/)
 - [Issue 365: PostgreSQL 19 Ships and Black Friday Deals](https://django-news.com/archive/issue-365-postgresql-19-ships-and-black-friday/)
 - [Issue 364: 2027 DSF Board Nominations](https://django-news.com/archive/issue-364-2027-dsf-board-nominations/)
 - [Issue 363: Wagtail's new API](https://django-news.com/archive/issue-363-wagtails-new-api/)
-- [Issue 362: Django 6.1.3, 6.0.10, and 5.2.19 Security Releases](https://django-news.com/archive/issue-362-django-613-6010-and-5219-security/)
 <!--END_SECTION:news-->
 
 ## Recent Django Jobs
@@ -44,11 +44,11 @@ Django News was started in 2019 by [@jefftriplett](https://github.com/jefftriple
 ## Recent Django Videos
 
 <!--START_SECTION:videos-->
-- [The Right Channel at the Right Time with Natalia Bidart](https://djangotv.com/videos/djangonaut-space/2026/the-right-channel-at-the-right-time-with-natalia-bidart/)
-- [From librarian to Djangonaut - My Open Source journey with Annabelle Wiegart](https://djangotv.com/videos/djangonaut-space/2026/from-librarian-to-djangonaut-my-open-source-journey-with-annabelle-wiegart/)
-- [Code Is Not the Bottleneck - Johannes Maron](https://djangotv.com/videos/djangochat/2026/code-is-not-the-bottleneck-johannes-maron/)
-- [Databases, Django APIs, and AI - Haki Benita](https://djangotv.com/videos/djangochat/2026/databases-django-apis-and-ai-haki-benita/)
-- [Orientation with Kojo Idrissa](https://djangotv.com/videos/djangocon-us/2026/orientation-with-kojo-idrissa-2/)
+- [State of Wagtail 2026](https://djangotv.com/videos/unknown/9999/state-of-wagtail-2026/)
+- [Wagtail-Pipit: Pairing Wagtail with Next.js](https://djangotv.com/videos/wagtail-space/2026/wagtail-pipit-pairing-wagtail-with-nextjs/)
+- [Wagtail Exact Crop](https://djangotv.com/videos/wagtail-space/2026/wagtail-exact-crop/)
+- [Wagtail Developer Reference](https://djangotv.com/videos/wagtail-space/2026/wagtail-developer-reference/)
+- [Battle of CMSes: How does Wagtail hold up?](https://djangotv.com/videos/wagtail-space/2026/battle-of-cmses-how-does-wagtail-hold-up/)
 <!--END_SECTION:videos-->
 
 ## Follow us
