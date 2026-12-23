@@ -44,11 +44,11 @@ Django News was started in 2019 by [@jefftriplett](https://github.com/jefftriple
 ## Recent Django Videos
 
 <!--START_SECTION:videos-->
+- [Improve your CV with help of your Django friends](https://djangotv.com/videos/djangocon-europe/2026/djangocon-europe-2026-improve-your-cv-with-help-of-your-django-friends/)
+- [llms.txt for developers](https://djangotv.com/videos/wagtail-space/2026/llmstxt-for-developers/)
 - [Djangonaut Showcase - Session 7](https://djangotv.com/videos/djangonaut-space/2026/djangonaut-showcase-session-7/)
 - [Building a Global Python Community – Abigail Dogbe](https://djangotv.com/videos/djangochat/2026/building-a-global-python-community-abigail-dogbe/)
 - [The Future of Django: What's New and What's Next](https://djangotv.com/videos/indypy/2026/the-future-of-django-whats-new-and-whats-next/)
-- [State of Wagtail 2026](https://djangotv.com/videos/wagtail-space/2026/state-of-wagtail-2026/)
-- [Wagtail-Pipit: Pairing Wagtail with Next.js](https://djangotv.com/videos/wagtail-space/2026/wagtail-pipit-pairing-wagtail-with-nextjs/)
 <!--END_SECTION:videos-->
 
 ## Follow us
