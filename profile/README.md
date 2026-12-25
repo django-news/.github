@@ -15,11 +15,11 @@ Django News was started in 2019 by [@jefftriplett](https://github.com/jefftriple
 ## Recent Django News
 
 <!--START_SECTION:news-->
+- [Issue 369: 2027 DSF Board Election Results](https://django-news.com/archive/issue-369-2027-dsf-board-election-results/)
 - [Issue 368: AI policy DEP & PSF Survey 2026](https://django-news.com/archive/issue-368-ai-policy-dep-psf-survey-2026/)
 - [Issue 367: DSF Board Election Voting Is Open](https://django-news.com/archive/issue-367-dsf-board-election-voting-is-open/)
 - [Issue 366: Meet the DSF's First Executive Director](https://django-news.com/archive/issue-366-meet-the-dsfs-first-executive-director/)
 - [Issue 365: PostgreSQL 19 Ships and Black Friday Deals](https://django-news.com/archive/issue-365-postgresql-19-ships-and-black-friday/)
-- [Issue 364: 2027 DSF Board Nominations](https://django-news.com/archive/issue-364-2027-dsf-board-nominations/)
 <!--END_SECTION:news-->
 
 ## Recent Django Jobs
