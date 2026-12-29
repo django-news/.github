@@ -25,8 +25,10 @@ Django News was started in 2019 by [@jefftriplett](https://github.com/jefftriple
 ## Recent Django Jobs
 
 <!--START_SECTION:jobs-->
-- [Senior Software Engineer](https://djangojobboard.com/5983/senior-software-engineer-mimic-proxy/)
-- [Senior Full-stack Engineer (Python/React) - Advertising](https://djangojobboard.com/5146/senior-full-stack-engineer-pythonreact-advertising-truelogic-software/)
+- [Engineering Manager](https://djangojobboard.com/6072/engineering-manager-vantage/)
+- [Staff Software Engineer](https://djangojobboard.com/6076/staff-software-engineer-focus-consulting-llc/)
+- [Senior Software Engineer](https://djangojobboard.com/6077/senior-software-engineer-focus-consulting-llc/)
+- [Staff Software Engineer](https://djangojobboard.com/6078/staff-software-engineer-spark-advisors/)
 <!--END_SECTION:jobs-->
 
 ## Recent Django Chat Podcast Episodes
